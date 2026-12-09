@@ -12,7 +12,7 @@ serial port of the panel.
 > checked only against a simulated panel. Make your first tries on site,
 > with the panel disarmed, and report what goes wrong.
 >
-> Unofficial integration, not affiliated with Visonic.
+> Visonic and its logo are trademarks of Johnson Controls. This integration is unofficial and is not affiliated with Visonic or Johnson Controls, nor endorsed or sponsored by either.
 
 ## Before you start
 

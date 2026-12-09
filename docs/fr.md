@@ -12,7 +12,7 @@ port série de la centrale.
 > vérifiée seulement face à une centrale simulée. Faites vos premiers essais
 > sur place, centrale désarmée, et signalez ce qui ne va pas.
 >
-> Intégration non officielle, sans lien avec Visonic.
+> Visonic et son logo sont des marques de Johnson Controls. Cette intégration est non officielle, sans lien avec Visonic ni avec Johnson Controls, et non approuvée par l'une ou l'autre.
 
 ## Avant de commencer
 

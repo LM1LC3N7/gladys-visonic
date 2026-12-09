@@ -82,3 +82,7 @@ an acknowledge is treated as ambiguous for 10 s; a command confirmed only by
 the state read back; a user code refused by the panel never sent again by
 itself; reconnection with growing waits (10 s to 5 min), kept across
 restarts; a flood or too many malformed frames cut the link.
+
+## Trademarks
+
+Visonic and its logo are trademarks of Johnson Controls. This integration is unofficial and is not affiliated with Visonic or Johnson Controls, nor endorsed or sponsored by either.

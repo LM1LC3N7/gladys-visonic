@@ -88,6 +88,7 @@ up to date at the end of every milestone.
   an arm away. **m2**: A7 events of the first 500 ms are read (an alarm kept
   by the adapter is still an alarm). **m4**: a disarm whose read an arm took
   says so ("an arming in progress took the line").
+- Official logo (rule of Louis 2026-12-05): forbidden, no logo. https://www.visonic.com is a Johnson Controls site whose terms (https://www.johnsoncontrols.com/legal/terms, section 4) say the Company logos are trademarks and must not be used without prior written permission. Owner read: Johnson Controls (footer "© 2026 Johnson Controls" of visonic.com; the terms are those of the applicable affiliate of Johnson Controls International plc).
 
 ## Decisions
 

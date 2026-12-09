@@ -7,8 +7,9 @@ panel, with the protocol of the open-source
 [pyvisonic](https://github.com/davesmeghead/pyvisonic) library (Visonic
 publishes none).
 
-> **Never tested with a real device.** Unofficial, not affiliated with
-> Visonic.
+> **Never tested with a real device.**
+>
+> Visonic and its logo are trademarks of Johnson Controls. This integration is unofficial and is not affiliated with Visonic or Johnson Controls, nor endorsed or sponsored by either.
 
 - Panel: state (disarmed, arming, entry delay, armed away, armed stay,
   programming), armed, ready, trouble, panel tamper, alarm in progress, fire
